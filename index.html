@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patil Mobile Shop</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: black;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    .banner {
+      text-align: center;
+      padding: 20px;
+      background: lightblue;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      width: 250px;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      background: green;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact {
+      text-align: center;
+      background: white;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>PATIL MOBILE SHOP 📱</h1>
+  <p>Best Mobile Shop in Your City</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Products</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="banner">
+  <h2>Latest Smartphones Available 🔥</h2>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1603899122237-5b06b33cbb9c">
+    <h3>iPhone 13</h3>
+    <p>₹50,000</p>
+    <button onclick="order('iPhone 13')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf">
+    <h3>Samsung Galaxy</h3>
+    <p>₹30,000</p>
+    <button onclick="order('Samsung Galaxy')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505">
+    <h3>Redmi Note</h3>
+    <p>₹15,000</p>
+    <button onclick="order('Redmi Note')">Buy Now</button>
+  </div>
+
+</div>
+
+<div class="contact">
+  <h2>Contact Us 📞</h2>
+  <p>📍 Location: Jalgaon</p>
+  <p>📱 Phone: 8010124176</p>
+
+  <a href="https://wa.me/8010124176">
+    <button>Chat on WhatsApp</button>
+  </a>
+</div>
+
+<footer>
+  <p>© 2026 Patil Mobile Shop</p>
+</footer>
+
+<script>
+function order(product){
+  var url="https://wa.me/8010124176?text=I want to buy "+product;
+  window.open(url);
+}
+</script>
+
+</body>
+</html>
